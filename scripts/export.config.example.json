@@ -1,0 +1,11 @@
+{
+  "fileKey": "YOUR_FIGMA_FILE_KEY",
+  "token": "YOUR_FIGMA_API_TOKEN",
+  "frames": [
+    { "name": "main-page", "nodeId": "113:30" },
+    { "name": "player-info", "nodeId": "428:2" },
+    { "name": "story-calendar", "nodeId": "237:511" },
+    { "name": "story-search", "nodeId": "207:2" },
+    { "name": "story-detail", "nodeId": "227:2" }
+  ]
+}
